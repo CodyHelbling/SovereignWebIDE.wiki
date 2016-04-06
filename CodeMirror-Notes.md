@@ -1,5 +1,3 @@
-http://codemirror.net/doc/manual.html
-
 ## The ChangeObj
 
 **Example:** changeObject is a JavaScript object of objects. 
@@ -32,4 +30,4 @@ http://codemirror.net/doc/manual.html
 
 
 ***
-
+**CodeMirror Link:** http://codemirror.net/doc/manual.html 
