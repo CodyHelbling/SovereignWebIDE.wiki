@@ -28,10 +28,10 @@
 ### Hit Commit
 [[Images/8.png]]
 
-### Record what your commit change in message.
+### Record what your commit change in message. Commit and Push.
 [[Images/9.png]]
 
-### Commit and Push
+### Push
 [[Images/10.png]]
 
 ### Check for the status of your push at the bottom middle of the page.
