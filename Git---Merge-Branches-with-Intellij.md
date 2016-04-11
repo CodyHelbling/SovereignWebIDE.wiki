@@ -25,10 +25,14 @@ This is how I do merges in Intellij. There is probably a more efficient way, so 
 
 ## Now, after you test the merge, commit your changes of master to the master branch.
 
+## Hit Commit
 [[Images/8.png]]
 
+## Record what your commit change in message.
 [[Images/9.png]]
 
+## Commit and Push
 [[Images/10.png]]
 
+## Check for the status of your push at the bottom middle of the page.
 [[Images/11.png]]
