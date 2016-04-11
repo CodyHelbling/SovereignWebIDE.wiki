@@ -13,8 +13,11 @@ This is how I do merges in Intellij. There is probably a more efficient way, so 
 ## Now checkout the master branch. This can be done by clicking on the bottom right Git toolbar, and selecting master -> checkout.
 [[Images/4.png]]
 
+## You should see the status of your checkout at the bottom middle of intelliJ.
 [[Images/5.png]]
 
+
+##
 [[Images/6.png]]
 
 [[Images/7.png]]
