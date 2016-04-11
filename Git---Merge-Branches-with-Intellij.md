@@ -3,3 +3,9 @@ This is how I do merges in Intellij. There is probably a more efficient way, so 
 [[Images/1.png]]
 
 [[Images/2.png]]
+
+[[Images/2.png]]
+
+[[Images/2.png]]
+
+[[Images/2.png]]
