@@ -4,12 +4,13 @@ This is how I do merges in Intellij. There is probably a more efficient way, so 
 ## You have updates to your branch, so you push the commit VCS button. 
 [[Images/1.png]]
 
-## Input a commit message, the commit and push your code to your branch.
+## Input a commit message, then commit and push your code to your branch.
 [[Images/2.png]]
 
-## Tt.
+## You should see the status of your push at the bottom center of Intellij.
 [[Images/3.png]]
 
+##
 [[Images/4.png]]
 
 [[Images/5.png]]
