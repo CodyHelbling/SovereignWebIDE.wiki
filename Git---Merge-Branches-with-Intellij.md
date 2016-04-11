@@ -10,7 +10,7 @@ This is how I do merges in Intellij. There is probably a more efficient way, so 
 ## You should see the status of your push at the bottom center of Intellij.
 [[Images/3.png]]
 
-##
+## Now checkout the master branch. This can be done by clicking on the bottom right Git toolbar, and selecting master -> checkout.
 [[Images/4.png]]
 
 [[Images/5.png]]
