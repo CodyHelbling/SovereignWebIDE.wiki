@@ -17,7 +17,7 @@ This is how I do merges in Intellij. There is probably a more efficient way, so 
 [[Images/5.png]]
 
 
-##
+## Merge your branch with the master branch. This is done by finding your branch in the Git tool at the bottom right, and selecting -> <your branch> -> merge.
 [[Images/6.png]]
 
 [[Images/7.png]]
