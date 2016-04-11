@@ -17,10 +17,13 @@ This is how I do merges in Intellij. There is probably a more efficient way, so 
 [[Images/5.png]]
 
 
-## Merge your branch with the master branch. This is done by finding your branch in the Git tool at the bottom right, and selecting -> <your branch> -> merge.
+## Merge your branch with the master branch. This is done by finding your branch in the Git tool at the bottom right, and selecting -> {your branch name} -> merge.
 [[Images/6.png]]
 
+## You should see a status at the bottom middle of intelliJ
 [[Images/7.png]]
+
+## Now, after you test the merge, commit your changes of master to the master branch.
 
 [[Images/8.png]]
 
