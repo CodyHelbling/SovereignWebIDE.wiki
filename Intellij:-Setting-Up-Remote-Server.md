@@ -19,10 +19,14 @@ Check if it worked....
 [[Images/RemoteServer/5.png]]
 You should now see the remote servers file structure in the left pane.
 [[Images/RemoteServer/6.png]]
+You can now create/edit/delete file on the remote server.
+
 ##To SSH into server
 Tools -> Start SSH session
 [[Images/RemoteServer/7.png]]
+
 Select the server to SSH into...
 [[Images/RemoteServer/8.png]]
-
+You should now have a SSH console in the bottom pane.
 [[Images/RemoteServer/9.png]]
+
